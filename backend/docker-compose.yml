@@ -1,0 +1,14 @@
+services:
+  interview-backend:
+    container_name: interview-backend
+    build:
+      context: .
+      dockerfile: Dockerfile 
+    ports: 
+      - "5051:5051"
+    env_file : .env 
+    environment:
+      - NODE_ENV=${NODE_ENV}
+    volumes:
+      - .:/app
+    command: npm run dev

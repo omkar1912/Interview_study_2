@@ -3,7 +3,8 @@ import dotenv from 'dotenv';
 import cors from 'cors';
 import { errorHandler } from './utils/error.handler.js';
 import logger from './utils/logger.js';
-import {rateLimit} from 'express-rate-limit';
+import { rateLimit } from 'express-rate-limit';
+import syncRoutes from './routes/sync.routes.js';
 
 dotenv.config();
 
@@ -35,12 +36,10 @@ app.use(cors({
 
 app.use(express.json());
 
-app.use('sync', syncRoutes);
+app.use('/api/sync', syncRoutes);
 
 app.use(errorHandler);
 
 app.listen(port, () => {
     logger.info(`Server is running on port ${port}`);
 });
-
-
