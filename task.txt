@@ -1,0 +1,16 @@
+Problem Statement is that , 
+
+I have to fetched the data from 1 api and transform the data and send to the system B . check the last Synced date And store the last synced date.
+
+Validate a api from both the system 
+1. Fetch The data from System A.
+2. Transform the data as per the requirement of System B.
+3. Send the data to  system B.
+4. Implement Cors
+5. Implement Rate limiting
+6. Validate System A URL and System B URl from .env
+7. Store the last Sysnced date in the file currently ().
+8. Implement error handling for API Calls and transformation
+9. Implement retry maechanism for failed API Calls witn exponential backoff strategy.
+10. Centralized the logging and save the logs in a file with proper message and timestamp.
+11. Vaidate the data before sendinf to system B like not empty, and all the required fields are there.
