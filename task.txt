@@ -14,3 +14,10 @@ Validate a api from both the system
 9. Implement retry maechanism for failed API Calls witn exponential backoff strategy.
 10. Centralized the logging and save the logs in a file with proper message and timestamp.
 11. Vaidate the data before sendinf to system B like not empty, and all the required fields are there.
+
+
+Point 2 in this Intgrate a webhook with Stripe or any paymentgateway
+
+1. Validate The webhook signature to ensure that the request is coming from Stripe or the payment gateway.
+2. Describe the handler for sucess, failure and Subcription events.
+3. Middleware for validating the signature 
