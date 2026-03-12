@@ -5,6 +5,8 @@ import { errorHandler } from './utils/error.handler.js';
 import logger from './utils/logger.js';
 import { rateLimit } from 'express-rate-limit';
 import syncRoutes from './routes/sync.routes.js';
+import webhookRoutes from './routes/webhook.routes.js';
+import { startCronJob } from './schedulars/cron.schedular.js';
 
 dotenv.config();
 
@@ -37,9 +39,11 @@ app.use(cors({
 app.use(express.json());
 
 app.use('/api/sync', syncRoutes);
+app.use('/webhook', webhookRoutes);
 
 app.use(errorHandler);
 
 app.listen(port, () => {
     logger.info(`Server is running on port ${port}`);
+    // startCronJob();
 });

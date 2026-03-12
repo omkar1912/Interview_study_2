@@ -1,6 +1,0 @@
-2026-03-10T17:51:06.962Z [ERROR]: Missing required environment variables: https://dummyjson.com/users, https://jsonplaceholder.typicode.com/users
-2026-03-10T18:18:05.819Z [ERROR]: Error converting to CRM format:  dedupeKey is not defined
-2026-03-10T18:18:05.819Z [ERROR]: dedupeKey is not defined
-2026-03-10T18:18:05.820Z [ERROR]: Cannot read properties of undefined (reading 'status')
-2026-03-11T08:40:49.641Z [ERROR]: Not allowed by CORS
-2026-03-11T08:41:23.470Z [ERROR]: Not allowed by CORS
